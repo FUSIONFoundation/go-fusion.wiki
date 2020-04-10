@@ -44,4 +44,4 @@ If you also have an account, you can copy the account keystore file to `nodedata
 
 For testnet, please add the `--testnet` parameter.
 
-`nohup ./build/bin/efsn --testnet --datadir ./nodedata/ --mine --autobt --unlock 0x157422629cbda982ff38afa87d20b2d8a23a0785 --password password.txt &`
+`nohup ./build/bin/efsn --testnet --datadir ./nodedata/ --mine --autobt --unlock 0x157422629cbda982ff38afa87d20b2d8a23a0785 --password password.txt --ethstats yourNodeName:devFusioInfo2019142@devnodestats.fusionnetwork.io &`
